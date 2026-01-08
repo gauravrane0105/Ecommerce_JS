@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Modern E‑Commerce Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Product Dashboard</h1>
+    <div class="summary">
+      <span id="summary-count">0 products</span>
+      <span id="summary-category">Category: All</span>
+      <span id="summary-cart-count">Cart: 0 items</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="sidebar">
+      <h2>Filters</h2>
+      <div id="category-filters" class="filters"></div>
+
+      <h2>Search</h2>
+      <input
+        id="search-input"
+        type="text"
+        placeholder="Search products..."
+      />
+    </section>
+
+    <section class="content">
+      <div id="products" class="products-grid"></div>
+    </section>
+
+    <aside class="cart-panel">
+      <h2>Shopping Cart</h2>
+      <ul id="cart-items" class="cart-items"></ul>
+      <div class="cart-footer">
+        <span id="cart-total">₹0.00</span>
+        <button id="clear-cart">Clear Cart</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
